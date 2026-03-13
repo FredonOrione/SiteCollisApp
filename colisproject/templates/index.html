@@ -1,0 +1,21 @@
+
+{% extends "base.html"%}
+
+{% block title%}
+Accueil - ColisApp
+{% endblock %}
+
+{% block content%}
+ <h1>ColisApp</h1>
+    <P>Bienvenue sur le site de livraison de colis</P>
+    {% if nb_colis == 0 %}
+        <p>il n'y aucun colis dans l'entrepot </p>
+    {% else %}
+        <p>Il y a actuellement {{nb_colis}} colis dans l'entrepot {{nom_entrepot}}</p>
+    <a href="/parcels">Voir les colis de l'entrepot</a>
+    {% endif %}
+<a href="/register">Ajouter un nouveau colis</a>
+<a href="/tracking">Suivi un colis</a>
+
+{% endblock%}
+

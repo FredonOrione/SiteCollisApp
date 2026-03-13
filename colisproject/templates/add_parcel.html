@@ -1,0 +1,14 @@
+{% extends 'base.html'%}
+{% block title%}
+    Ajout de colis - colis
+{% endblock%}
+
+{% block content%}
+    <h2>Ajout de colis</h2>
+    <form method="post">
+        {% csrf_token%}
+        {{ form }}
+        <button type="submit">Enregister le colis</button>
+    </form>
+    <a href="/">Revenir a l'acceuil</a>
+{% endblock%}
